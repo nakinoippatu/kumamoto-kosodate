@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T02:44:45.283417",
-  "count": 140,
+  "updated_at": "2026-11-30T03:03:26.852794",
+  "count": 137,
   "events": [
     {
       "title": "令和8年度未就園児クラスぽっぽ組",
@@ -73,20 +73,6 @@
       "body_preview": ""
     },
     {
-      "title": "【小学3-5年生】マイクラ＆ミニゲームづくりプログラミング",
-      "date_raw": "2026年11月22日",
-      "date_iso": "2026-11-22",
-      "time_raw": "",
-      "location": "",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "小学生以上",
-      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1763.html",
-      "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
       "title": "【小学生】レゴロボットプログラミングロボコン体験会＆短期教室",
       "date_raw": "2026年11月22日",
       "date_iso": "2026-11-22",
@@ -111,34 +97,6 @@
       "target_age": "指定なし",
       "url": "https://www.kumamoto-kekkon-kosodate.jp/page1927.html",
       "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "熊本ママさんブラスバンドONE PEACE♡コンサート2026",
-      "date_raw": "2026年11月29日",
-      "date_iso": "2026-11-29",
-      "time_raw": "",
-      "location": "",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1775.html",
-      "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "＜小学生対象＞ クリスマスリース作り",
-      "date_raw": "2026-11-29",
-      "date_iso": "2026-11-29",
-      "time_raw": "10:30〜11:00",
-      "location": "幸田児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031630/index.html",
-      "source": "幸田児童館",
       "needs_reservation": false,
       "body_preview": ""
     },
