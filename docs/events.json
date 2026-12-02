@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:18:17.442394",
-  "count": 137,
+  "updated_at": "2026-12-02T17:07:57.596449",
+  "count": 141,
   "events": [
     {
       "title": "令和8年度未就園児クラスぽっぽ組",
@@ -97,48 +97,6 @@
       "target_age": "指定なし",
       "url": "https://www.kumamoto-kekkon-kosodate.jp/page1927.html",
       "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "12月1日（火曜日）「よんで☺よんでのかい」",
-      "date_raw": "2026年12月1日",
-      "date_iso": "2026-12-01",
-      "time_raw": "",
-      "location": "",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1956.html",
-      "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "防犯カメラ設置工事 詳細は裏面へ",
-      "date_raw": "2026年12月1日",
-      "date_iso": "2026-12-01",
-      "time_raw": "10:30〜11:00",
-      "location": "熊本市中央区本荘（本荘保育園内）",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031482/index.html",
-      "source": "総合子育て支援センター",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "デビューデー",
-      "date_raw": "2026年12月1日",
-      "date_iso": "2026-12-01",
-      "time_raw": "11:00〜11:30",
-      "location": "熊本市西区小島（小島保育園内）",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji00364624/index.html",
-      "source": "小島子育て支援センター",
       "needs_reservation": false,
       "body_preview": ""
     },
@@ -549,6 +507,34 @@
       "body_preview": ""
     },
     {
+      "title": "子育て中のママのためのお金の教室",
+      "date_raw": "2026年12月8日",
+      "date_iso": "2026-12-08",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "生活支援",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1919.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
+      "title": "おせち料理にチャレンジ！",
+      "date_raw": "2026年12月8日",
+      "date_iso": "2026-12-08",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1763.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
       "title": "ベランダ遊び",
       "date_raw": "2026年12月8日",
       "date_iso": "2026-12-08",
@@ -843,6 +829,20 @@
       "body_preview": ""
     },
     {
+      "title": "龍山学苑子ども食堂〖つどい〗～12月13日開催～",
+      "date_raw": "2026年12月13日",
+      "date_iso": "2026-12-13",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1718.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
       "title": "★みつばち　誕生会",
       "date_raw": "2026年12月13日",
       "date_iso": "2026-12-13",
@@ -882,6 +882,20 @@
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
       "needs_reservation": true,
+      "body_preview": ""
+    },
+    {
+      "title": "赤ちゃんの向き癖、頭の形相談会😊",
+      "date_raw": "2026年12月15日",
+      "date_iso": "2026-12-15",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "発達・育児相談",
+      "target_age": "0歳",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1945.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
       "body_preview": ""
     },
     {
@@ -952,6 +966,20 @@
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
       "needs_reservation": true,
+      "body_preview": ""
+    },
+    {
+      "title": "12月16日（水曜日）【0歳からのクリスマスを楽しもう会】",
+      "date_raw": "2026年12月16日",
+      "date_iso": "2026-12-16",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "0歳",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1956.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
       "body_preview": ""
     },
     {
@@ -1333,6 +1361,20 @@
       "body_preview": ""
     },
     {
+      "title": "大好評が止まらない！【イライラ感情コントロール技術教えます】",
+      "date_raw": "2026年12月23日",
+      "date_iso": "2026-12-23",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1740.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
       "title": "お話会 10:00～ 30",
       "date_raw": "2026年12月23日",
       "date_iso": "2026-12-23",
@@ -1525,6 +1567,20 @@
       "target_age": "指定なし",
       "url": "https://ogihoiku.com/page-76/",
       "source": "城南子育て支援センター",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
+      "title": "“心の居場所”もっとキツくなる前に・・",
+      "date_raw": "2026年12月26日",
+      "date_iso": "2026-12-26",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1934.html",
+      "source": "子育てナビ",
       "needs_reservation": false,
       "body_preview": ""
     },
