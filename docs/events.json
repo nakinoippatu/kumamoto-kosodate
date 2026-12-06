@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:14:59.189026",
-  "count": 139,
+  "updated_at": "2026-12-06T02:53:47.979153",
+  "count": 136,
   "events": [
     {
       "title": "令和8年度未就園児クラスぽっぽ組",
@@ -279,62 +279,6 @@
       "target_age": "指定なし",
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
-      "needs_reservation": true,
-      "body_preview": ""
-    },
-    {
-      "title": "12月5日（土曜日）ガキ大将のクリスマス会～五福公民館ホール～",
-      "date_raw": "2026年12月5日",
-      "date_iso": "2026-12-05",
-      "time_raw": "",
-      "location": "",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1946.html",
-      "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "クリスマスリース作りイベントを開催いたします🎄✨",
-      "date_raw": "2026年12月5日",
-      "date_iso": "2026-12-05",
-      "time_raw": "",
-      "location": "",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1930.html",
-      "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "★マリア先生のチャレンジ！EnjoyEnglish(ベビー)　12月5日",
-      "date_raw": "2026年12月05日",
-      "date_iso": "2026-12-05",
-      "time_raw": "09:15〜10:00",
-      "location": "熊本市こども文化会館",
-      "apply_info": "事前申込",
-      "category": "その他",
-      "target_age": "0歳",
-      "url": "https://www.kodomobunka.jp/event/event.cgi?mode=view&eventyid=7987",
-      "source": "こども文化会館",
-      "needs_reservation": true,
-      "body_preview": ""
-    },
-    {
-      "title": "★ハーフバースデー　６か月を迎える赤ちゃんをお祝いします",
-      "date_raw": "2026年12月05日",
-      "date_iso": "2026-12-05",
-      "time_raw": "10:30〜10:50",
-      "location": "熊本市こども文化会館",
-      "apply_info": "事前申込",
-      "category": "その他",
-      "target_age": "0歳",
-      "url": "https://www.kodomobunka.jp/event/event.cgi?mode=view&eventyid=8222",
-      "source": "こども文化会館",
       "needs_reservation": true,
       "body_preview": ""
     },
@@ -1790,6 +1734,20 @@
       "category": "その他",
       "target_age": "0歳",
       "url": "https://www.kodomobunka.jp/event/event.cgi?mode=view&eventyid=7988",
+      "source": "こども文化会館",
+      "needs_reservation": true,
+      "body_preview": ""
+    },
+    {
+      "title": "★ハーフバースデー　６か月を迎える赤ちゃんをお祝いします",
+      "date_raw": "2027年01月16日",
+      "date_iso": "2027-01-16",
+      "time_raw": "10:30〜10:50",
+      "location": "熊本市こども文化会館",
+      "apply_info": "事前申込",
+      "category": "その他",
+      "target_age": "0歳",
+      "url": "https://www.kodomobunka.jp/event/event.cgi?mode=view&eventyid=8222",
       "source": "こども文化会館",
       "needs_reservation": true,
       "body_preview": ""
