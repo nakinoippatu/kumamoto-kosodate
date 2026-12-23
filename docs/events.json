@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T02:58:20.676197",
-  "count": 136,
+  "updated_at": "2026-12-23T01:54:03.784662",
+  "count": 131,
   "events": [
     {
       "title": "令和8年度未就園児クラスぽっぽ組",
@@ -423,20 +423,6 @@
       "body_preview": ""
     },
     {
-      "title": "朝の活動 1月カレンダー製作 【製作セット】",
-      "date_raw": "2026-12-08",
-      "date_iso": "2026-12-08",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "親子ふれあい",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
       "title": "ベランダ遊び",
       "date_raw": "2026年12月8日",
       "date_iso": "2026-12-08",
@@ -619,34 +605,6 @@
       "body_preview": ""
     },
     {
-      "title": "朝の活動 小麦粉粘土あそび 【予約制】",
-      "date_raw": "2026-12-13",
-      "date_iso": "2026-12-13",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "親子ふれあい",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "のりもので あそぼう！",
-      "date_raw": "2026-12-14",
-      "date_iso": "2026-12-14",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
       "title": "おはなしほっとタイム",
       "date_raw": "2026年12月14日",
       "date_iso": "2026-12-14",
@@ -672,20 +630,6 @@
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
       "needs_reservation": true,
-      "body_preview": ""
-    },
-    {
-      "title": "おはなし会 ボランティアの方々 （10時30分）",
-      "date_raw": "2026-12-15",
-      "date_iso": "2026-12-15",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "親子ふれあい",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
       "body_preview": ""
     },
     {
@@ -756,20 +700,6 @@
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
       "needs_reservation": true,
-      "body_preview": ""
-    },
-    {
-      "title": "午後は講座のため 遊べません",
-      "date_raw": "2026-12-16",
-      "date_iso": "2026-12-16",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
       "body_preview": ""
     },
     {
@@ -955,34 +885,6 @@
       "body_preview": ""
     },
     {
-      "title": "朝の活動 つくってあそぼう （製作セット）",
-      "date_raw": "2026-12-20",
-      "date_iso": "2026-12-20",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "親子ふれあい",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "大きなキャンバスに おえかきしよう！",
-      "date_raw": "2026-12-21",
-      "date_iso": "2026-12-21",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
       "title": "おはなしほっとタイム",
       "date_raw": "2026年12月21日",
       "date_iso": "2026-12-21",
@@ -1035,20 +937,6 @@
       "target_age": "指定なし",
       "url": "https://www.rikigo-sakura.jp/childcare/",
       "source": "さくらっこ子育て支援センター",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "朝の活動 はっぴーたいむ【予約制】 12ヶ月までの乳児対象",
-      "date_raw": "2026-12-22",
-      "date_iso": "2026-12-22",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
       "needs_reservation": false,
       "body_preview": ""
     },
@@ -1347,20 +1235,6 @@
       "body_preview": ""
     },
     {
-      "title": "朝の活動 2月カレンダー製作 【製作セット】",
-      "date_raw": "2026-12-29",
-      "date_iso": "2026-12-29",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "親子ふれあい",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
       "title": "年末年始は12/29～1/3までお休みです。 みなさまよいお年をお迎えください。",
       "date_raw": "2026年12月29日",
       "date_iso": "2026-12-29",
@@ -1403,6 +1277,20 @@
       "body_preview": ""
     },
     {
+      "title": "朝の活動 2月カレンダー製作 【製作セット】",
+      "date_raw": "2026-12-29",
+      "date_iso": "2026-12-29",
+      "time_raw": "10:30〜",
+      "location": "託麻児童館",
+      "apply_info": "",
+      "category": "親子ふれあい",
+      "target_age": "指定なし",
+      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
+      "source": "託麻児童館",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
       "title": "1/4（月）までお休みです",
       "date_raw": "2026-12-29",
       "date_iso": "2026-12-29",
@@ -1427,20 +1315,6 @@
       "target_age": "指定なし",
       "url": "https://www.city.kumamoto.jp/kiji0031631/index.html",
       "source": "西部児童館",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "午後は講座のため 遊べません",
-      "date_raw": "2026-12-30",
-      "date_iso": "2026-12-30",
-      "time_raw": "10:30〜",
-      "location": "託麻児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
-      "source": "託麻児童館",
       "needs_reservation": false,
       "body_preview": ""
     },
@@ -1470,6 +1344,20 @@
       "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
       "source": "西里子育て支援センター",
       "needs_reservation": true,
+      "body_preview": ""
+    },
+    {
+      "title": "午後は講座のため 遊べません",
+      "date_raw": "2026-12-30",
+      "date_iso": "2026-12-30",
+      "time_raw": "10:30〜",
+      "location": "託麻児童館",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.city.kumamoto.jp/kiji0031634/index.html",
+      "source": "託麻児童館",
+      "needs_reservation": false,
       "body_preview": ""
     },
     {
@@ -1515,6 +1403,20 @@
       "body_preview": ""
     },
     {
+      "title": "1月5日（火曜日）「よんで☺よんでのかい」",
+      "date_raw": "2027年1月5日",
+      "date_iso": "2027-01-05",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1718.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
       "title": "mamaタイム 14:00～15:00",
       "date_raw": "2027年1月7日",
       "date_iso": "2027-01-07",
@@ -1553,6 +1455,20 @@
       "target_age": "指定なし",
       "url": "https://www.city.kumamoto.jp/kiji00364627/index.html",
       "source": "京町台子育て支援センター",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
+      "title": "乳幼児あそびの会「新春ころころくらぶ～土曜拡大版」",
+      "date_raw": "2027年1月9日",
+      "date_iso": "2027-01-09",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "その他",
+      "target_age": "3〜5歳",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1955.html",
+      "source": "子育てナビ",
       "needs_reservation": false,
       "body_preview": ""
     },
@@ -1636,6 +1552,20 @@
       "category": "産前・産後",
       "target_age": "0歳",
       "url": "https://www.kumamoto-kekkon-kosodate.jp/page1927.html",
+      "source": "子育てナビ",
+      "needs_reservation": false,
+      "body_preview": ""
+    },
+    {
+      "title": "🥄初めての離乳食教室～子育てがちょっと楽になるヒント～🥄",
+      "date_raw": "2027年1月14日",
+      "date_iso": "2027-01-14",
+      "time_raw": "",
+      "location": "",
+      "apply_info": "",
+      "category": "食育・栄養",
+      "target_age": "指定なし",
+      "url": "https://www.kumamoto-kekkon-kosodate.jp/page1946.html",
       "source": "子育てナビ",
       "needs_reservation": false,
       "body_preview": ""
