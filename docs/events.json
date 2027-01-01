@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:02:37.547092",
-  "count": 49,
+  "updated_at": "2027-01-01T02:20:00.209436",
+  "count": 46,
   "events": [
     {
       "title": "令和8年度未就園児クラスぽっぽ組",
@@ -41,48 +41,6 @@
       "target_age": "小学生以上",
       "url": "https://www.kumamoto-kekkon-kosodate.jp/page1931.html",
       "source": "子育てナビ",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "おやすみ",
-      "date_raw": "2026年12月31日",
-      "date_iso": "2026-12-31",
-      "time_raw": "10:00〜",
-      "location": "熊本市南区合志（力合さくら子ども園内）",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.rikigo-sakura.jp/childcare/",
-      "source": "さくらっこ子育て支援センター",
-      "needs_reservation": false,
-      "body_preview": ""
-    },
-    {
-      "title": "★年末年始 お休み",
-      "date_raw": "2026年12月31日",
-      "date_iso": "2026-12-31",
-      "time_raw": "10:30〜11:00",
-      "location": "熊本市北区硯川町（西里保育園内）",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji00364618/index.html",
-      "source": "西里子育て支援センター",
-      "needs_reservation": true,
-      "body_preview": ""
-    },
-    {
-      "title": "9 ～1/3",
-      "date_raw": "2026-12-31",
-      "date_iso": "2026-12-31",
-      "time_raw": "11:00〜",
-      "location": "西部児童館",
-      "apply_info": "",
-      "category": "その他",
-      "target_age": "指定なし",
-      "url": "https://www.city.kumamoto.jp/kiji0031631/index.html",
-      "source": "西部児童館",
       "needs_reservation": false,
       "body_preview": ""
     },
